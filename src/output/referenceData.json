@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-02T01:15:59.714Z",
+  "refreshedAt": "2026-12-03T06:17:00.186Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -1218,6 +1218,10 @@
           "url": "https://www.hltv.org/team/13181/basement-boys"
         },
         {
+          "label": "Official Site",
+          "url": "https://tbboys.com/"
+        },
+        {
           "label": "Faceit",
           "url": "https://www.faceit.com/en/teams/e3ef49cf-b51e-4b0d-92c5-59f317194a5b"
         },
@@ -1529,7 +1533,7 @@
         "🇺🇸 [jared](https://liquipedia.net/counterstrike/jared)",
         "🇨🇦 [Drop](https://liquipedia.net/counterstrike/Drop%20(Canadian%20player))",
         "🇺🇸 [Wolffe](https://liquipedia.net/counterstrike/Wolffe)",
-        "🇩🇰 [stesso](https://liquipedia.net/counterstrike/stesso)"
+        "🇺🇸 [Fruitcupx](https://liquipedia.net/counterstrike/Fruitcupx)"
       ],
       "coach": "",
       "subs": [],
@@ -2374,7 +2378,6 @@
       "roster": [
         "🇭🇷 [Matheos](https://liquipedia.net/counterstrike/Matheos)",
         "🇫🇮 [Banjo](https://liquipedia.net/counterstrike/Banjo)",
-        "🇸🇪 [ztr ♛](https://liquipedia.net/counterstrike/ztr)",
         "🇫🇮 [podi](https://liquipedia.net/counterstrike/podi)",
         "🇸🇪 [jocab](https://liquipedia.net/counterstrike/jocab)"
       ],
@@ -5357,11 +5360,11 @@
       "initials": "Sashi",
       "logoWhite": false,
       "roster": [
-        "🇩🇰 [Zyphon](https://liquipedia.net/counterstrike/Zyphon)",
         "🇻🇳 [Anlelele](https://liquipedia.net/counterstrike/Anlelele)"
       ],
       "coach": "🇩🇰 [HUNDEN](https://liquipedia.net/counterstrike/HUNDEN)",
       "subs": [
+        "🇩🇰 [Zyphon](https://liquipedia.net/counterstrike/Zyphon)",
         "🇩🇰 [acoR](https://liquipedia.net/counterstrike/acoR)",
         "🇩🇰 [Cabbi](https://liquipedia.net/counterstrike/Cabbi)",
         "🇩🇰 [Beccie](https://liquipedia.net/counterstrike/Beccie)"
@@ -5753,13 +5756,14 @@
       "logoWhite": false,
       "roster": [
         "🇨🇳 [JamYoung](https://liquipedia.net/counterstrike/JamYoung)",
-        "🇨🇳 [Moseyuh](https://liquipedia.net/counterstrike/Moseyuh)",
         "🇨🇳 [Mercury ♛](https://liquipedia.net/counterstrike/Mercury)",
         "🇨🇳 [Jee](https://liquipedia.net/counterstrike/Jee)",
-        "🇨🇳 [Zero](https://liquipedia.net/counterstrike/Zero%20(Su%20Jingshen))"
+        "🇨🇳 [Zero](https://liquipedia.net/counterstrike/Zero%20(Su%20Jingshen))",
+        "🇨🇳 [L1haNg](https://liquipedia.net/counterstrike/L1haNg)"
       ],
       "coach": "🇨🇳 [zhokiNg](https://liquipedia.net/counterstrike/zhokiNg)",
       "subs": [
+        "🇨🇳 [Moseyuh](https://liquipedia.net/counterstrike/Moseyuh)",
         "🇨🇳 [DANK1NG](https://liquipedia.net/counterstrike/DANK1NG)"
       ],
       "links": [
