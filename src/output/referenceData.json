@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-03T06:17:00.186Z",
+  "refreshedAt": "2026-12-04T14:21:19.172Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -610,13 +610,14 @@
       "logoWhite": false,
       "roster": [
         "🇩🇰 [raalz ♛](https://liquipedia.net/counterstrike/raalz)",
-        "🇩🇰 [kraghen](https://liquipedia.net/counterstrike/kraghen)",
         "🇵🇱 [Flayy](https://liquipedia.net/counterstrike/Flayy)",
-        "🇹🇷 [rim3](https://liquipedia.net/counterstrike/rim3)",
         "🇵🇱 [b1elany](https://liquipedia.net/counterstrike/b1elany)"
       ],
       "coach": "🇩🇰 [BERRY](https://liquipedia.net/counterstrike/BERRY)",
-      "subs": [],
+      "subs": [
+        "🇩🇰 [kraghen](https://liquipedia.net/counterstrike/kraghen)",
+        "🇹🇷 [rim3 (loan: wraith pcific)](https://liquipedia.net/counterstrike/rim3)"
+      ],
       "links": [
         {
           "label": "Liquipedia",
@@ -1723,15 +1724,15 @@
     {
       "hltvName": "DEPO",
       "name": "DEPO",
-      "flagName": "🌍 DEPO",
+      "flagName": "🇺🇿 DEPO",
       "initials": "DEPO",
       "logoWhite": false,
       "roster": [
         "🇺🇿 [wetfy](https://liquipedia.net/counterstrike/wetfy)",
         "🇺🇿 [shoxs](https://liquipedia.net/counterstrike/shoxs)",
-        "🇷🇺 [Krad](https://liquipedia.net/counterstrike/Krad)"
+        "🇺🇿 [sh1seido](https://liquipedia.net/counterstrike/sh1seido)"
       ],
-      "coach": "",
+      "coach": "🇷🇺 [Meand](https://liquipedia.net/counterstrike/Meand)",
       "subs": [
         "🇺🇿 [sh1seido](https://liquipedia.net/counterstrike/sh1seido)"
       ],
@@ -1769,7 +1770,7 @@
         "🇧🇪 [CrePoW](https://liquipedia.net/counterstrike/CrePoW)",
         "🇺🇸 [Pose1doNN](https://liquipedia.net/counterstrike/Pose1doNN)",
         "🇬🇧 [CoolComs](https://liquipedia.net/counterstrike/CoolComs)",
-        "🇺🇸 [corn](https://liquipedia.net/counterstrike/corn)"
+        "🇺🇸 [SeRCEra](https://liquipedia.net/counterstrike/SeRCEra)"
       ],
       "coach": "🇺🇸 [ynoT](https://liquipedia.net/counterstrike/ynoT)",
       "subs": [
@@ -1815,7 +1816,8 @@
       "roster": [
         "🇩🇰 [Fallis](https://liquipedia.net/counterstrike/Fallis)",
         "🇩🇰 [ETYYY](https://liquipedia.net/counterstrike/ETYYY)",
-        "🇩🇰 [Viggo](https://liquipedia.net/counterstrike/Viggo)"
+        "🇩🇰 [Viggo](https://liquipedia.net/counterstrike/Viggo)",
+        "🇩🇰 [stesso](https://liquipedia.net/counterstrike/stesso)"
       ],
       "coach": "🇩🇰 [redeye](https://liquipedia.net/counterstrike/redeye%20(Danish%20player))",
       "subs": [],
@@ -2105,7 +2107,7 @@
         },
         {
           "label": "Twitter",
-          "url": "https://twitter.com/TeamFalconsGG"
+          "url": "https://twitter.com/TeamFalconsCS2"
         },
         {
           "label": "Facebook",
@@ -2113,11 +2115,11 @@
         },
         {
           "label": "Instagram",
-          "url": "https://www.instagram.com/teamfalconsgg"
+          "url": "https://www.instagram.com/teamfalconscs"
         },
         {
           "label": "TikTok",
-          "url": "https://www.tiktok.com/@falcons.esports"
+          "url": "https://www.tiktok.com/@teamfalcons.cs"
         },
         {
           "label": "YouTube",
@@ -3055,15 +3057,20 @@
     {
       "hltvName": "HYPERSPIRIT",
       "name": "HYPERSPIRIT",
-      "flagName": "🌍 HYPERSPIRIT",
+      "flagName": "🇪🇺 HYPERSPIRIT",
       "initials": "HYPERSPIRIT",
       "logoWhite": false,
       "roster": [
         "🇩🇰 [Q-Q](https://liquipedia.net/counterstrike/Q-Q)",
-        "🇩🇰 [Scr0b](https://liquipedia.net/counterstrike/Scr0b)"
+        "🇫🇮 [myltsi](https://liquipedia.net/counterstrike/myltsi)",
+        "🇺🇦 [rendysky](https://liquipedia.net/counterstrike/rendysky)",
+        "🇵🇱 [hfah](https://liquipedia.net/counterstrike/hfah)",
+        "🇸🇪 [SHiNE ♛](https://liquipedia.net/counterstrike/SHiNE)"
       ],
       "coach": "🇧🇪 [Rickertje](https://liquipedia.net/counterstrike/Rickertje)",
-      "subs": [],
+      "subs": [
+        "🇩🇰 [Scr0b](https://liquipedia.net/counterstrike/Scr0b)"
+      ],
       "links": [
         {
           "label": "Liquipedia",
@@ -4255,7 +4262,7 @@
         "🇨🇳 [mixer](https://liquipedia.net/counterstrike/mixer)",
         "🇱🇻 [deeN](https://liquipedia.net/counterstrike/deeN)"
       ],
-      "coach": "🇺🇦 [lmbt](https://liquipedia.net/counterstrike/lmbt)",
+      "coach": "",
       "subs": [
         "🇵🇹 [opdust](https://liquipedia.net/counterstrike/opdust)"
       ],
@@ -4899,10 +4906,11 @@
         "🇧🇷 [snow](https://liquipedia.net/counterstrike/snow)",
         "🇧🇷 [saffee](https://liquipedia.net/counterstrike/saffee)",
         "🇧🇷 [Rkzinho](https://liquipedia.net/counterstrike/Rkzinho)",
-        "🇧🇷 [Tatu](https://liquipedia.net/counterstrike/Tatu)"
+        "🇧🇷 [gtw](https://liquipedia.net/counterstrike/gtw)"
       ],
       "coach": "🇧🇷 [rikz](https://liquipedia.net/counterstrike/rikz)",
       "subs": [
+        "🇧🇷 [Tatu](https://liquipedia.net/counterstrike/Tatu)",
         "🇧🇷 [piriajr](https://liquipedia.net/counterstrike/piriajr)",
         "🇧🇷 [v$m](https://liquipedia.net/counterstrike/v%24m)",
         "🇺🇾 [dgt (loan: 9z)](https://liquipedia.net/counterstrike/dgt)",
@@ -4962,7 +4970,6 @@
       ],
       "coach": "🇫🇷 [NBK-](https://liquipedia.net/counterstrike/NBK-)",
       "subs": [
-        "🇵🇱 [cej0t](https://liquipedia.net/counterstrike/cej0t)",
         "🇵🇱 [mynio](https://liquipedia.net/counterstrike/mynio)"
       ],
       "links": [
@@ -5113,13 +5120,10 @@
       "logoWhite": false,
       "roster": [
         "🇨🇳 [Summer ♛](https://liquipedia.net/counterstrike/Summer)",
-        "🇨🇳 [L1haNg](https://liquipedia.net/counterstrike/L1haNg)",
-        "🇨🇳 [ChildKing](https://liquipedia.net/counterstrike/ChildKing)",
-        "🇨🇳 [chengking ](https://liquipedia.net/counterstrike/chengking%20)",
-        "🇨🇳 [3gl ](https://liquipedia.net/counterstrike/3gl%20)",
-        "🇨🇳 [Trash ](https://liquipedia.net/counterstrike/Trash%20)"
+        "🇨🇳 [chengking](https://liquipedia.net/counterstrike/chengking)",
+        "🇨🇳 [Trash](https://liquipedia.net/counterstrike/Trash)"
       ],
-      "coach": "🇹🇼 [Marek ](https://liquipedia.net/counterstrike/Marek%20)",
+      "coach": "🇹🇼 [Marek](https://liquipedia.net/counterstrike/Marek)",
       "subs": [],
       "links": [
         {
