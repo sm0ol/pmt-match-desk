@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-10T21:58:28.760Z",
+  "refreshedAt": "2026-12-11T22:54:15.162Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -2089,14 +2089,15 @@
       "logoCode": "falcons",
       "logoWhite": false,
       "roster": [
-        "🇧🇦 [NiKo](https://liquipedia.net/counterstrike/NiKo)",
+        "🇧🇦 [NiKo ♛](https://liquipedia.net/counterstrike/NiKo)",
         "🇩🇰 [TeSeS](https://liquipedia.net/counterstrike/TeSeS)",
-        "🇷🇺 [m0NESY](https://liquipedia.net/counterstrike/m0NESY)",
-        "🇷🇺 [kyousuke](https://liquipedia.net/counterstrike/kyousuke)",
-        "🇩🇰 [karrigan ♛](https://liquipedia.net/counterstrike/karrigan)"
+        "🇷🇺 [m0NESY](https://liquipedia.net/counterstrike/m0NESY)"
       ],
       "coach": "🇩🇰 [zonic](https://liquipedia.net/counterstrike/zonic)",
-      "subs": [],
+      "subs": [
+        "🇷🇺 [kyousuke](https://liquipedia.net/counterstrike/kyousuke)",
+        "🇩🇰 [karrigan](https://liquipedia.net/counterstrike/karrigan)"
+      ],
       "links": [
         {
           "label": "Liquipedia",
@@ -3257,7 +3258,7 @@
         "🇺🇦 [cptkurtka023](https://liquipedia.net/counterstrike/cptkurtka023)",
         "🇺🇦 [headtr1ck](https://liquipedia.net/counterstrike/headtr1ck)"
       ],
-      "coach": "",
+      "coach": "🇺🇦 [jR](https://liquipedia.net/counterstrike/jR)",
       "subs": [
         "🇺🇦 [onic](https://liquipedia.net/counterstrike/onic)",
         "🇺🇦 [Flierax](https://liquipedia.net/counterstrike/Flierax)",
