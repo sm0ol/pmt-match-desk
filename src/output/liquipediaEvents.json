@@ -1,9 +1,9 @@
 {
   "source": "https://liquipedia.net (see data/event-sources.json)",
-  "refreshedAt": "2026-12-13T20:55:33.974Z",
+  "refreshedAt": "2026-12-15T00:36:32.725Z",
   "events": [
     {
-      "name": "BLAST Open Fall 2026",
+      "name": "BLAST Open Porto 2026",
       "aliases": [],
       "flag": "🇵🇹",
       "city": "Porto / Copenhagen",
