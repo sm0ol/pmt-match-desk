@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-15T00:36:44.725Z",
+  "refreshedAt": "2026-12-16T01:55:21.533Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -384,6 +384,22 @@
   ],
   "teams": [
     {
+      "hltvName": "100RA",
+      "name": "100RA",
+      "flagName": "🇲🇳 100RA",
+      "initials": "100RA",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/13718/100ra"
+        }
+      ]
+    },
+    {
       "hltvName": "100 Thieves",
       "name": "100 Thieves",
       "flagName": "🇪🇺 100 Thieves",
@@ -461,10 +477,6 @@
       "coach": "🇷🇺 [groove](https://liquipedia.net/counterstrike/groove)",
       "subs": [],
       "links": [
-        {
-          "label": "Liquipedia",
-          "url": "https://liquipedia.net/counterstrike/1w_Team"
-        },
         {
           "label": "HLTV",
           "url": "https://www.hltv.org/team/10621/1win"
@@ -601,15 +613,30 @@
       ]
     },
     {
+      "hltvName": "6yuBoJIbl",
+      "name": "6yuBoJIbl",
+      "flagName": "🇰🇿 6yuBoJIbl",
+      "initials": "Буйволы",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14079/6yubojlbl"
+        }
+      ]
+    },
+    {
       "hltvName": "9INE",
       "name": "9INE",
-      "flagName": "🇪🇺 9INE",
+      "flagName": "🌍 9INE",
       "initials": "9INE",
-      "logoFlag": "🇪🇺",
+      "logoFlag": "🌍",
       "logoCode": "9ine",
       "logoWhite": false,
       "roster": [
-        "🇩🇰 [raalz ♛](https://liquipedia.net/counterstrike/raalz)",
         "🇵🇱 [Flayy](https://liquipedia.net/counterstrike/Flayy)",
         "🇵🇱 [b1elany](https://liquipedia.net/counterstrike/b1elany)"
       ],
@@ -876,6 +903,22 @@
       ]
     },
     {
+      "hltvName": "ex-Alter Ego",
+      "name": "ex-Alter Ego",
+      "flagName": "🌏 ex-Alter Ego",
+      "initials": "ex-AE",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/9958/alter-ego"
+        }
+      ]
+    },
+    {
       "hltvName": "Alter Ego",
       "name": "Alter Ego",
       "flagName": "🌏 Alter Ego",
@@ -1102,6 +1145,22 @@
         {
           "label": "Twitch",
           "url": "https://www.twitch.tv/auroragaming_tv"
+        }
+      ]
+    },
+    {
+      "hltvName": "Avengers",
+      "name": "Avengers",
+      "flagName": "🇨🇳 Avengers",
+      "initials": "Avengers",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14172/avengers"
         }
       ]
     },
@@ -1645,7 +1704,7 @@
       "coach": "",
       "subs": [
         "🌍 [alpha](https://liquipedia.net/counterstrike/alpha)",
-        "🇷🇺 [Mokuj1n](https://liquipedia.net/counterstrike/Mokuj1n)",
+        "🇷🇺 [Mokuj1n (loan: ex-rustec)](https://liquipedia.net/counterstrike/Mokuj1n)",
         "🇷🇺 [bl1x1](https://liquipedia.net/counterstrike/bl1x1)",
         "🇷🇺 [lov1kus](https://liquipedia.net/counterstrike/lov1kus)"
       ],
@@ -3755,7 +3814,7 @@
       ]
     },
     {
-      "hltvName": "🇧🇷 Low Cortisol BR",
+      "hltvName": "Low Cortisol BR",
       "name": "Low Cortisol",
       "flagName": "🇧🇷 Low Cortisol",
       "initials": "Low Cortisol",
@@ -3925,6 +3984,22 @@
       ]
     },
     {
+      "hltvName": "Maestro KR",
+      "name": "Maestro",
+      "flagName": "🇰🇷 Maestro",
+      "initials": "Maestro",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14112/maestro-kr"
+        }
+      ]
+    },
+    {
       "hltvName": "magic",
       "name": "magic",
       "flagName": "🇷🇺 magic",
@@ -4002,6 +4077,22 @@
         {
           "label": "Twitch",
           "url": "https://www.twitch.tv/marsbornegaming"
+        }
+      ]
+    },
+    {
+      "hltvName": "MARKandLARRY",
+      "name": "MARKnLARRY",
+      "flagName": "🇦🇺 MARKnLARRY",
+      "initials": "MnL",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/9942/markandlarry"
         }
       ]
     },
@@ -4528,7 +4619,7 @@
         },
         {
           "label": "HLTV",
-          "url": "https://www.hltv.org/team/7969/nemiga"
+          "url": "https://www.hltv.org/team/4411/ninjas-in-pyjamas"
         },
         {
           "label": "Official Site",
@@ -4588,7 +4679,7 @@
         },
         {
           "label": "HLTV",
-          "url": "https://www.hltv.org/team/7187/nexus"
+          "url": "https://www.hltv.org/team/4411/ninjas-in-pyjamas"
         },
         {
           "label": "Official Site",
@@ -4624,7 +4715,7 @@
       "links": [
         {
           "label": "HLTV",
-          "url": "https://www.hltv.org/team/13667/nexvoid"
+          "url": "https://www.hltv.org/team/4411/ninjas-in-pyjamas"
         }
       ]
     },
@@ -4687,6 +4778,22 @@
         {
           "label": "Weibo",
           "url": "https://weibo.com/NiPGaming"
+        }
+      ]
+    },
+    {
+      "hltvName": "Nora",
+      "name": "Nora Gaming",
+      "flagName": "🇨🇳 Nora Gaming",
+      "initials": "Nora",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14156/nora"
         }
       ]
     },
@@ -4798,6 +4905,22 @@
         {
           "label": "Twitch",
           "url": "https://www.twitch.tv/nuclear_tigeres"
+        }
+      ]
+    },
+    {
+      "hltvName": "Oasis",
+      "name": "Oasis Gaming",
+      "flagName": "🇵🇭 Oasis Gaming",
+      "initials": "Oasis",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14033/oasis"
         }
       ]
     },
@@ -5703,6 +5826,22 @@
         {
           "label": "HLTV",
           "url": "https://www.hltv.org/team/13375/sportsbetexpert"
+        }
+      ]
+    },
+    {
+      "hltvName": "Stallions",
+      "name": "Stallions",
+      "flagName": "🌍 Stallions",
+      "initials": "Stallions",
+      "logoWhite": false,
+      "roster": [],
+      "coach": "",
+      "subs": [],
+      "links": [
+        {
+          "label": "HLTV",
+          "url": "https://www.hltv.org/team/14081/stallions"
         }
       ]
     },
