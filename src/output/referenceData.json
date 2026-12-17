@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-16T16:42:58.625Z",
+  "refreshedAt": "2026-12-17T12:24:29.632Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -1880,8 +1880,9 @@
       "roster": [
         "🇩🇰 [Fallis](https://liquipedia.net/counterstrike/Fallis)",
         "🇩🇰 [ETYYY](https://liquipedia.net/counterstrike/ETYYY)",
-        "🇩🇰 [Viggo](https://liquipedia.net/counterstrike/Viggo)",
-        "🇩🇰 [stesso](https://liquipedia.net/counterstrike/stesso)"
+        "🇩🇰 [GA1De ♛](https://liquipedia.net/counterstrike/GA1De)",
+        "🇩🇰 [LethJ](https://liquipedia.net/counterstrike/LethJ)",
+        "🇩🇰 [Z1noz](https://liquipedia.net/counterstrike/Z1noz)"
       ],
       "coach": "🇩🇰 [redeye](https://liquipedia.net/counterstrike/redeye%20(Danish%20player))",
       "subs": [],
@@ -5656,12 +5657,13 @@
       "roster": [
         "🇨🇿 [beastik ♛](https://liquipedia.net/counterstrike/beastik)",
         "🇨🇿 [SHOCK](https://liquipedia.net/counterstrike/SHOCK)",
-        "🇵🇱 [kisserek](https://liquipedia.net/counterstrike/kisserek)",
         "🇲🇰 [stressarN](https://liquipedia.net/counterstrike/stressarN)",
         "🇷🇴 [MoDo](https://liquipedia.net/counterstrike/MoDo)"
       ],
       "coach": "🇨🇿 [bfull](https://liquipedia.net/counterstrike/bfull)",
-      "subs": [],
+      "subs": [
+        "🇵🇱 [kisserek](https://liquipedia.net/counterstrike/kisserek)"
+      ],
       "links": [
         {
           "label": "Liquipedia",
