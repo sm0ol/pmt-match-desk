@@ -1,6 +1,6 @@
 {
   "source": "https://github.com/asbmeyers/Post-Match-Thread-Creator",
-  "refreshedAt": "2026-12-30T13:41:49.137Z",
+  "refreshedAt": "2026-12-31T13:55:04.707Z",
   "events": [
     {
       "name": "ESL Challenger League Season 52 North America Cup 1",
@@ -1554,7 +1554,6 @@
       "subs": [
         "🇦🇷 [KAISER](https://liquipedia.net/counterstrike/KAISER)",
         "🇺🇾 [zock](https://liquipedia.net/counterstrike/zock%20(Uruguayan%20player))",
-        "🇧🇷 [pepe](https://liquipedia.net/counterstrike/pepe)",
         "🇧🇷 [urban0](https://liquipedia.net/counterstrike/urban0)"
       ],
       "links": [
@@ -1605,7 +1604,7 @@
         "🇺🇸 [Wolffe](https://liquipedia.net/counterstrike/Wolffe)",
         "🇺🇸 [Fruitcupx](https://liquipedia.net/counterstrike/Fruitcupx)"
       ],
-      "coach": "",
+      "coach": "🇧🇷 [darkpsy](https://liquipedia.net/counterstrike/darkpsy)",
       "subs": [],
       "links": [
         {
@@ -2820,7 +2819,6 @@
       "logoWhite": false,
       "roster": [
         "🇩🇰 [Tauson](https://liquipedia.net/counterstrike/Tauson)",
-        "🇸🇪 [REZ](https://liquipedia.net/counterstrike/REZ)",
         "🇵🇱 [hypex](https://liquipedia.net/counterstrike/hypex)",
         "🇷🇺 [FL4MUS](https://liquipedia.net/counterstrike/FL4MUS)",
         "🇷🇺 [shalfey ♛](https://liquipedia.net/counterstrike/shalfey)"
@@ -4355,8 +4353,7 @@
         "🇱🇻 [ay0k](https://liquipedia.net/counterstrike/ay0k)",
         "🇩🇰 [Nikodeon ♛](https://liquipedia.net/counterstrike/Nikodeon)",
         "🇫🇷 [eSx-](https://liquipedia.net/counterstrike/eSx-)",
-        "🇨🇳 [mixer](https://liquipedia.net/counterstrike/mixer)",
-        "🇱🇻 [deeN](https://liquipedia.net/counterstrike/deeN)"
+        "🇨🇳 [mixer](https://liquipedia.net/counterstrike/mixer)"
       ],
       "coach": "",
       "subs": [
@@ -5023,14 +5020,15 @@
       "logoCode": "pain",
       "logoWhite": true,
       "roster": [
-        "🇧🇷 [biguzera ♛](https://liquipedia.net/counterstrike/biguzera)",
+        "🇧🇷 [biguzera](https://liquipedia.net/counterstrike/biguzera)",
         "🇧🇷 [snow](https://liquipedia.net/counterstrike/snow)",
-        "🇧🇷 [saffee](https://liquipedia.net/counterstrike/saffee)",
         "🇧🇷 [Rkzinho](https://liquipedia.net/counterstrike/Rkzinho)",
-        "🇧🇷 [gtw](https://liquipedia.net/counterstrike/gtw)"
+        "🇧🇷 [gtw](https://liquipedia.net/counterstrike/gtw)",
+        "🇧🇷 [n1ssim ♛](https://liquipedia.net/counterstrike/n1ssim)"
       ],
       "coach": "🇧🇷 [rikz](https://liquipedia.net/counterstrike/rikz)",
       "subs": [
+        "🇧🇷 [saffee](https://liquipedia.net/counterstrike/saffee)",
         "🇧🇷 [Tatu](https://liquipedia.net/counterstrike/Tatu)",
         "🇧🇷 [piriajr](https://liquipedia.net/counterstrike/piriajr)",
         "🇧🇷 [v$m](https://liquipedia.net/counterstrike/v%24m)",
@@ -5597,7 +5595,6 @@
       "logoWhite": false,
       "roster": [
         "🇦🇷 [abizz](https://liquipedia.net/counterstrike/abizz)",
-        "🇦🇷 [ivz](https://liquipedia.net/counterstrike/ivz)",
         "🇦🇷 [naz](https://liquipedia.net/counterstrike/naz)",
         "🇦🇷 [tom1jed ♛](https://liquipedia.net/counterstrike/tom1jed)",
         "🇦🇷 [guty](https://liquipedia.net/counterstrike/guty)"
